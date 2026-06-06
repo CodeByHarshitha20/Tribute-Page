@@ -1,5 +1,5 @@
 Completed as part of freeCodeCamp Responsive Web Design Certification.
-I posted my final project to here as well: https://codepen.io/editor/pen
+I posted my final project to here as well: https://codepen.io/editor/skbgdqqk-the-lessful/pen/019e9c99-7d3f-75c4-8e7f-168481369a62
 
 Requirements
 
